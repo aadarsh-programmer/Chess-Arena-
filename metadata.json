@@ -1,0 +1,6 @@
+{
+  "name": "Chess Arena",
+  "description": "Play chess against a smart engine, play local multiplayer on the same phone, solve interactive chess puzzles, and customize beautiful visual themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
